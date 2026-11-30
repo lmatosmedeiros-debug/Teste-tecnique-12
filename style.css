@@ -1,0 +1,160 @@
+@import url("https://googleapis.com");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #2854fe;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header,
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+}
+
+.header {
+  border-bottom: 1px solid #4784ff;
+}
+
+.header h2 {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.footer h3 {
+  font-size: 12px;
+  font-weight: 400;
+  opacity: 0.75;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.hero {
+  padding: 40px 24px;
+  border-bottom: 1px solid #4784ff;
+}
+
+.hero h1 {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 15px;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+.card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 24px;
+  min-height: 200px;
+  border-bottom: 1px solid #4784ff;
+}
+
+.card h2 {
+  font-size: 36px;
+  font-weight: 500;
+}
+
+.card p {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 40px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.card span {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+}
+
+@media (min-width: 900px) {
+  .header,
+  .footer {
+    padding: 20px 40px;
+  }
+
+  .grid {
+    grid-template-columns: 1.2fr 1fr 1fr;
+  }
+
+  .hero {
+    grid-row: span 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+    border-right: 1px solid #4784ff;
+    border-bottom: none;
+  }
+
+  .hero h1 {
+    font-size: 54px;
+  }
+
+  .card {
+    padding: 40px;
+  }
+
+  .card:nth-child(2),
+  .card:nth-child(4) {
+    border-right: 1px solid #4784ff;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero {
+    grid-column: 1 / -1;
+  }
+
+  .card:nth-child(2),
+  .card:nth-child(4) {
+    border-right: 1px solid #4784ff;
+  }
+}
